@@ -1,0 +1,9 @@
+# Runtime dependencies for predict, score, train, and evaluation.
+# Pins match the versions used to reproduce the handout scores in README.md.
+numpy==2.2.6
+scipy==1.18.1
+scikit-learn==1.9.0
+librosa==0.11.0
+soundfile==0.14.0
+joblib==1.6.0
+pandas==3.1.2
